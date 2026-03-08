@@ -1,0 +1,82 @@
+[
+    {
+        "id": "ATT001",
+        "employeeId": "EP2349005",
+        "employeeName": "Amy Smith",
+        "avatar": "https://i.pravatar.cc/150?img=1",
+        "department": "Creative Division",
+        "status": "Arrived Late",
+        "time": "08:12 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT002",
+        "employeeId": "EP2349006",
+        "employeeName": "Barbara Gray",
+        "avatar": "https://i.pravatar.cc/150?img=2",
+        "department": "HR Division",
+        "status": "Punctual",
+        "time": "08:00 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT003",
+        "employeeId": "EP2348772",
+        "employeeName": "Maria Moore",
+        "avatar": "https://i.pravatar.cc/150?img=9",
+        "department": "Creative Division",
+        "status": "Punctual",
+        "time": "07:55 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT004",
+        "employeeId": "EP2349001",
+        "employeeName": "James Carter",
+        "avatar": "https://i.pravatar.cc/150?img=12",
+        "department": "Development Division",
+        "status": "Punctual",
+        "time": "07:58 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT005",
+        "employeeId": "EP2349003",
+        "employeeName": "Daniel Okonkwo",
+        "avatar": "https://i.pravatar.cc/150?img=11",
+        "department": "Development Division",
+        "status": "Arrived Late",
+        "time": "08:25 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT006",
+        "employeeId": "EP2349004",
+        "employeeName": "Priya Sharma",
+        "avatar": "https://i.pravatar.cc/150?img=23",
+        "department": "Creative Division",
+        "status": "Punctual",
+        "time": "08:01 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT007",
+        "employeeId": "EP2349008",
+        "employeeName": "Emma Johansson",
+        "avatar": "https://i.pravatar.cc/150?img=26",
+        "department": "Operations Division",
+        "status": "Punctual",
+        "time": "07:50 AM",
+        "type": "Check-in"
+    },
+    {
+        "id": "ATT008",
+        "employeeId": "EP2348123",
+        "employeeName": "Stephen Wong",
+        "avatar": "https://i.pravatar.cc/150?img=13",
+        "department": "Development Division",
+        "status": "Absent",
+        "time": "—",
+        "type": "Check-in"
+    }
+]

@@ -1,0 +1,81 @@
+{
+    "totalEmployees": 250,
+    "activeToday": 235,
+    "newHiresToday": 3,
+    "openPositions": 12,
+    "topPerformers": [
+        {
+            "id": "EP2348772",
+            "name": "Maria Moore",
+            "avatar": "https://i.pravatar.cc/150?img=9",
+            "score": 99
+        },
+        {
+            "id": "EP2349001",
+            "name": "James Carter",
+            "avatar": "https://i.pravatar.cc/150?img=12",
+            "score": 98
+        },
+        {
+            "id": "EP2348123",
+            "name": "Stephen Wong",
+            "avatar": "https://i.pravatar.cc/150?img=13",
+            "score": 97
+        },
+        {
+            "id": "EP2349002",
+            "name": "Amira Lee",
+            "avatar": "https://i.pravatar.cc/150?img=5",
+            "score": 95
+        },
+        {
+            "id": "EP2349003",
+            "name": "Daniel Okonkwo",
+            "avatar": "https://i.pravatar.cc/150?img=11",
+            "score": 94
+        }
+    ],
+    "departmentBreakdown": [
+        {
+            "department": "Development",
+            "count": 82
+        },
+        {
+            "department": "Creative",
+            "count": 45
+        },
+        {
+            "department": "HR",
+            "count": 28
+        },
+        {
+            "department": "Marketing",
+            "count": 25
+        },
+        {
+            "department": "Finance",
+            "count": 22
+        },
+        {
+            "department": "Sales",
+            "count": 20
+        },
+        {
+            "department": "Operations",
+            "count": 18
+        },
+        {
+            "department": "Legal",
+            "count": 10
+        }
+    ],
+    "attendanceSnapshot": {
+        "checkedIn": 235,
+        "late": 12,
+        "absent": 14
+    },
+    "leaveRequests": {
+        "pending": 61,
+        "total": 244
+    }
+}

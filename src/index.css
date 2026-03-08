@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ── Enable class-based dark mode (Tailwind v4) ─── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "SF Pro", "San Francisco", "Inter", sans-serif;
+  --animate-fadeInUp: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-scaleIn: scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+/* ── Base Theme Variables ─────────────────────────── */
+@layer base {
+  :root {
+    --bg-gradient: #f5f5f7;
+    --text-primary: #1d1d1f;
+
+    /* Glass Colors */
+    --glass-bg: rgba(255, 255, 255, 0.75);
+    --glass-bg-hover: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(0, 0, 0, 0.04);
+    --glass-border-inner: transparent;
+    --glass-shadow: rgba(0, 0, 0, 0.04);
+    --glass-inner-bg: rgba(255, 255, 255, 0.5);
+
+    --dashboard-grad-1: #0071e3;
+    --dashboard-grad-2: #4ba0f5;
+  }
+
+  /* Dark Mode Overrides */
+  .dark {
+    --bg-gradient: #000000;
+    --text-primary: #f5f5f7;
+
+    /* Glass Colors for Dark Mode */
+    --glass-bg: rgba(29, 29, 31, 0.75);
+    --glass-bg-hover: rgba(29, 29, 31, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-inner: transparent;
+    --glass-shadow: rgba(0, 0, 0, 0.4);
+    --glass-inner-bg: rgba(44, 44, 46, 0.5);
+
+    --dashboard-grad-1: #2997ff;
+    --dashboard-grad-2: #6ebaff;
+  }
+
+  body {
+    font-family: var(--font-family-sans);
+    -webkit-font-smoothing: antialiased;
+    color: var(--text-primary);
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    min-height: 100vh;
+    transition: background 0.5s ease, color 0.5s ease;
+  }
+}
+
+/* ── Keyframe Animations ──────────────────────────────── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes gradientShift {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes sliderFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+}
+
+@keyframes pulse-dot {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes gradientShift {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* ── Glassmorphism Design System ──────────────────────── */
+@layer utilities {
+
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 4px 24px -1px var(--glass-shadow);
+    border-radius: 1.25rem;
+    transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .glass-card-hover:hover {
+    background: var(--glass-bg-hover);
+    box-shadow: 0 8px 32px -4px var(--glass-shadow);
+    transform: translateY(-2px);
+  }
+
+  .glass-card-dark {
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow:
+      0 4px 24px -1px rgba(0, 0, 0, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    border-radius: 1.5rem;
+  }
+
+  .glass-inner {
+    background: var(--glass-inner-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--glass-border);
+    border-radius: 1rem;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, var(--dashboard-grad-1) 0%, var(--dashboard-grad-2) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Fallback gradient text overrides for specific themes */
+  :root .gradient-text-logo {
+    background: linear-gradient(135deg, #1d1d1f 0%, #434345 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .dark .gradient-text-logo {
+    background: linear-gradient(135deg, #f5f5f7 0%, #bcbcbe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-btn {
+    background: linear-gradient(135deg, var(--dashboard-grad-1) 0%, var(--dashboard-grad-2) 100%);
+    background-size: 200% auto;
+    animation: gradientShift 3s ease infinite;
+  }
+
+  .glass-glow {
+    box-shadow:
+      0 0 30px rgba(99, 102, 241, 0.15),
+      0 8px 40px rgba(0, 0, 0, 0.08);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    height: 6px;
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgba(203, 213, 225, 0.6);
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
